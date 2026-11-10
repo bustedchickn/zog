@@ -1,5 +1,10 @@
 # Discord receive research and verification
 
+**Migration note (November 6, 2026):** This research and its local evidence apply
+to the TypeScript reference harness. The new Phoenix implementation is text-only.
+Recheck native Elixir voice receive, encryption, and Windows/Linux compatibility
+before choosing its transport. See [implementation notes](implementation-notes.md).
+
 Inspected before writing the voice adapter on October 22, 2026 (client local date).
 
 ## Sources

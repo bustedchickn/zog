@@ -1,5 +1,15 @@
 # Zog
 
+**Implementation direction:** Zog is moving to **Elixir + Phoenix LiveView + Ecto**.
+The first persisted offline text slice is implemented in [`phoenix/`](phoenix/README.md).
+Ash is deferred. See [the migration plan](PLAN.md) and
+[implementation notes, next steps, and concerns](docs/implementation-notes.md).
+
+To try the new app: `cd phoenix`, `mix setup`, then `mix phx.server`; open
+[the Phoenix dashboard](http://127.0.0.1:4000). The remaining documentation below
+describes the **TypeScript reference implementation**, including Discord/audio
+features that have not yet been migrated.
+
 A first vertical slice of a Discord dungeon master for **D&D 5e 2014 / SRD 5.1**. One local process hosts the Discord bot, rules engine, SQLite campaign store, server-side audio mixer and React dashboard.
 
 **Status:** the offline flow works and is tested. Discord receive/send adapters and optional OpenAI providers are implemented. A real two-person Discord call and paid-provider requests have **not** been tested in this workspace; credentials are required. This is not a complete autonomous DM or complete 5e implementation.
